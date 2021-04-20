@@ -3,3 +3,8 @@
 Here is my documentation.
 
 
+| Information Type | Description |
+---| --- |
+| Concept | Use it to provide conceptual information; answers the question "What is this?" |
+| Task | Use it to provide instructional information; answers the question "How do I do this?" |
+| Reference | Use it to provide additional information, such as reference values. |
