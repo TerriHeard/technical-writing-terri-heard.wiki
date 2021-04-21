@@ -26,3 +26,11 @@ Here is my documentation.
 [For more information, contact me.](mailto:heard.terri464@gmail.com)
 
 
+## Use Your Smartphone Calculator to Calculate Total Purchase Cost
+1. On the **Home** screen, use your finger to swipe to the next screen
+2. Tap **Tools** icon
+3. On **Tools** window, tap **Calculator** icon
+4. On ****Calculator**** keyboard, tap **1**, then the **+** key, then **2**.
+5. Tap the **=** sign
+The total cost of your purchase appears.
+
