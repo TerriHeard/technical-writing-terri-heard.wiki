@@ -10,3 +10,5 @@ Here is my documentation.
 | Reference | Use it to provide additional information, such as reference values. |
 
 ![Bouquet of pink roses](https://github.com/TerriHeard/technical-writing-terri-heard/blob/main/FLOWERS.png)
+
+[For more information, contact me.](mailto:heard.terri464@gmail.com)
