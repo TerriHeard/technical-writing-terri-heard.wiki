@@ -11,4 +11,4 @@ Here is my documentation.
 
 ![Bouquet of pink roses](https://github.com/TerriHeard/technical-writing-terri-heard/blob/main/FLOWERS.png)
 
-[For more information, contact me.](mailto:heard.terri464@gmail.com)
+For more information, [contact me](heard.terri464@gmail.com).
