@@ -10,11 +10,12 @@ The Paint application that comes with the Microsoft Windows operating system is 
 * Resize
 * Crop
 * Correct
-* Color 
-* Convert to 3D and
+* Color and
 * Add shapes and text
 
 to a graphic or photo.
+
+Paint 3D, which allows you to create, edit and manipulate 3D images as well as convert 2D images into 3D images can be accessed from Paint but functions as its own separate app with its own menu, image library, and features. Therefore, the Paint 3D features are covered in a separate document. _[Include link when available.]_
 
 
 ### Example
