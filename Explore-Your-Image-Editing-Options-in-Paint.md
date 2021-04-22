@@ -13,6 +13,7 @@ The Paint application that comes with the Microsoft Windows operating system is 
 * Color 
 * Convert to 3D and
 * Add shapes and text
+
 to a graphic or photo.
 
 
