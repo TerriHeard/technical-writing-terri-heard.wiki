@@ -10,9 +10,10 @@ The Paint application that comes with the Microsoft Windows operating system is 
 * Resize
 * Crop
 * Correct
-* Alter and
-* Add text to
-a graphic or photo.
+* Color 
+* Convert to 3D and
+* Add shapes and text
+to a graphic or photo.
 
 
 ### Example
