@@ -25,7 +25,7 @@ For example, the photo of pink roses below
 
 Can go from a simple photo to a greeting with the addition of text.
 
-![Bouquet of pink roses with text "I Love You"](https://github.com/TerriHeard/technical-writing-terri-heard/blob/main/Flowers_002_with%20text.png)
+
 
 _In this section provide an example of the conceptual information you plan to provide. A specific example often helps your users better understand a concept._
 
