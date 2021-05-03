@@ -87,10 +87,32 @@ The Add Text function allows you to increase your image's impact by including ap
 ### Adding Color
 Although the Color function is somewhat limited in Paint, in that it cannot literally change the color of items within an image (as you could with Adobe Photoshop), it can still be used to powerful effect. For example, you can add a border to an image. 
 
-INSERT THE COLOR MENU
+![Bouquet of pink roses with text "I Love You" and pink border](https://github.com/TerriHeard/technical-writing-terri-heard/blob/main/016_Flowers%20with%20colored%20border.png)
 
 You can also wash the image out to black and white [CONFIRM THAT] 
 
 ### Adding a Shape
 As with adding text, the Add Shape function can also increase the impact of your image.
 
+![Bouquet of pink roses with text "I Love You" a heart shape and pink border](https://github.com/TerriHeard/technical-writing-terri-heard/blob/main/017_Flowers%20with%20heart%20and%20colored%20border.png)
+
+The heart shape reinforces the "I Love You" message which increases the impact of the image of the bouquet of flowers.
+
+
+
+## Best Practices
+There are some best practices to follow when using Paint and GitHub. Keep them in mind once you become comfortable with using the basic Paint functions. Following these practices will save you time and protect you from major errors.
+
+### Using Paint
+When editing images in Paint, always work on a COPY of the image, NOT THE ORIGINAL. That way if you make a catastrophic error that can't be undone by the Undo tool, you will still have the original image.
+
+When creating an edited version of an image, save the edited version as a SEPARATE IMAGE. Again, this protects the original. 
+
+When applying multiple edits to an image (for example, resizing, then correcting, then cropping, then adding shapes and text, etc.) try to save each separate edit as a separate image. Paint does not have the layer functions of Photoshop. In Photoshop, you can edit each layer separately so that you can easily undo a major change without starting at square one. This is not possible in Paint. Saving each major change as a separate image is the next best thing.
+
+
+### Using GitHub
+Before inserting an image into a GitHub Wiki, always create enough space in the text to allow one line of space above the image and one line of 
+space below it when it's inserted. Otherwise the image will run right into the text and distort the text formatting.
+
+Work with TWO TABS OPEN when adding images. That way you can keep your Wiki editing screen open while still being able to access the link to the images you need. Otherwise, you will continually have to close your Wiki document in order to retrieve the image link and reopen the document to insert it.
