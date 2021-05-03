@@ -19,6 +19,13 @@ Paint 3D, which allows you to create, edit and manipulate 3D images as well as c
 
 
 ### Example
+For example, the photo of pink roses below
+
+![Bouquet of pink roses](https://github.com/TerriHeard/technical-writing-terri-heard/blob/main/FLOWERS.png)
+
+Can go from a simple photo to a greeting with the addition of text.
+
+
 
 _In this section provide an example of the conceptual information you plan to provide. A specific example often helps your users better understand a concept._
 
