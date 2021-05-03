@@ -52,7 +52,9 @@ It's important to know which option you've selected before making your selection
 ### Copy Function
 The Copy function allows you to duplicate part or all of an image and paste the duplicate into the same image, a new image, or onto a blank canvas from which the duplicate can be saved as its own image.
 
+INSERT IMAGE OF COPY AND PASTE ICONS
 
+INSERT EXAMPLE OF COPYING
 
 The Copy function is also an excellent tool for correcting imperfections in an image. 
 
@@ -66,12 +68,29 @@ Although image correction is not an explicitly offered function in Paint, the to
 6. Clicking to set the selection.
 The blemish is now removed and the image looks perfect.
 
+INSERT EXAMPLE
 
 
+### Crop Function
+The Crop function allows you to edit the image by removing any part of it you wish. It is different than deleting elements of an image as the Crop function automatically ...
 
-Crop
-Resize
-Add Text
-Add color
-Add Shape
-Correct
+INSERT CROP MENU OPTION
+
+### Resize Function
+The Resize function allows you to reduce or enlarge the image while maintaining its proportions. Note: Image resolution or clarity may be diminished when enlarged.
+INSERT IMAGE OF THE RESIZE OPTION
+
+### Adding Text
+The Add Text function allows you to increase your image's impact by including appropriate text. As listed in the original example, an image of a bouqute of roses is transformed from simply an image to a greeting with the addition of the words "I Love You". The Add Text funciton allows you to choose from a full range of font types and styles. This allows you to adjust the tone of the message.
+
+
+### Adding Color
+Although the Color function is somewhat limited in Paint, in that it cannot literally change the color of items within an image (as you could with Adobe Photoshop), it can still be used to powerful effect. For example, you can add a border to an image. 
+
+INSERT THE COLOR MENU
+
+You can also wash the image out to black and white [CONFIRM THAT] 
+
+### Adding a Shape
+As with adding text, the Add Shape function can also increase the impact of your image.
+
