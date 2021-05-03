@@ -26,10 +26,48 @@ Can go from a simple photo to a greeting with the addition of text.
 
 NOTES
 Topics to Cover
-The Paint Menu
 
-Select
-Copy
+### The Paint Menu
+As shown below, the main Paint functions are contained in the ribbon menu. 
+![Paint Ribbon Menu](https://github.com/TerriHeard/technical-writing-terri-heard/blob/main/002_Paint%20Ribbon%20Menu.png)
+The menu also contains three tabs
+File
+Home
+View
+
+### Select Function
+The Select function allows you to copy all or part of an image. Once the selection is made it can be pasted back into the same image, pasted into another image, or pasted into a blank canvas and saved as its own individual image in the .png, .jpg, .bmp, or .gif formats.
+
+![Select option in Paint](https://github.com/TerriHeard/technical-writing-terri-heard/blob/main/004_Paint%20SELECT%20Menu.png)
+
+The Select Function offers a mini-menu of further options. You can 
+* Select in rectangular shape
+* Select in irregular shape
+* Select as a transparency - this will remove the background from the selection so that it will paste into another image or onto a blank canvas without its background as if it was a transparency
+* Select and delete.
+
+It's important to know which option you've selected before making your selection.
+
+
+### Copy Function
+The Copy function allows you to duplicate part or all of an image and paste the duplicate into the same image, a new image, or onto a blank canvas from which the duplicate can be saved as its own image.
+
+
+
+The Copy function is also an excellent tool for correcting imperfections in an image. 
+
+### Image Correction
+Although image correction is not an explicitly offered function in Paint, the tools that Paint provides allow for simple image correction. For example, a blemish can be removed by
+1. Finding a clean section of the image
+2. Selecting it
+3. Copying it
+4. Pasting it
+5. Moving the selection over the blemish 
+6. Clicking to set the selection.
+The blemish is now removed and the image looks perfect.
+
+
+
 
 Crop
 Resize
