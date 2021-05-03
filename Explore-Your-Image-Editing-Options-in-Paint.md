@@ -24,6 +24,16 @@ Can go from a simple photo to a greeting with the addition of text.
 
 ![Bouquet of pink roses with text "I Love You"](https://github.com/TerriHeard/technical-writing-terri-heard/blob/main/Flowers_002_with%20text_REDUCED_003.png)
 
-
+NOTES
+Topics to Cover
 The Paint Menu
 
+Select
+Copy
+
+Crop
+Resize
+Add Text
+Add color
+Add Shape
+Correct
